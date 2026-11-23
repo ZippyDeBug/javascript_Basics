@@ -46,7 +46,6 @@ function createParagraph() {
 }
 
 
-
 // ***Button Loops***
 // buttons is a node list. It looks and acts much like an array.
 const buttons = document.querySelectorAll("button");
@@ -133,3 +132,17 @@ return str
 // alert( filtered ); // 3,1 (matching values)
 
 // alert( arr ); // 5,3,8,1 (not modified)
+
+
+
+//Take Names example, to take the first name from the users and add it to an array in let names.
+let john = { name: "John", age: 25 };
+let pete = { name: "Pete", age: 30 };
+let mary = { name: "Mary", age: 28 };
+
+let users = [ john, pete, mary ];
+
+let names = users.map(item => item.name);
+//Also done in the longer form :
+// let names = users.map(takeNames);
+// function takeNames (item) {return item.name}
