@@ -143,6 +143,21 @@ let mary = { name: "Mary", age: 28 };
 let users = [ john, pete, mary ];
 
 let names = users.map(item => item.name);
+console.log(names)
 //Also done in the longer form :
 // let names = users.map(takeNames);
 // function takeNames (item) {return item.name}
+
+
+
+ john = { name: "John", surname: "Smith", id: 1 };
+ pete = { name: "Pete", surname: "Hunt", id: 2 };
+ mary = { name: "Mary", surname: "Key", id: 3 };
+
+function getFullName (item) {
+  return [item.name, item.surname].join("");
+   
+}
+
+let usersMapped = users.map(getFullName)
+console.log(usersMapped)
